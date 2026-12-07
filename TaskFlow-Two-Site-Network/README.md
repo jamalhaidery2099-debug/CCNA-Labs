@@ -28,4 +28,41 @@ The network connects the Head Office (HO) and Branch Office through two Cisco ro
 ## Routing
 Static routing is configured between the two office networks.
 
-**R
+**R1-HO:**
+`ip route 10.10.20.0 255.255.255.0 10.10.255.2`
+
+**R2-Branch:**
+`ip route 10.10.10.0 255.255.255.0 10.10.255.1`
+
+## Connectivity Testing
+Connectivity was tested between PCs at both offices.
+
+- PC1-Dev to PC3-Team1: 4 packets sent, 4 received, 0% packet loss.
+- PC3-Team1 to PC1-Dev: 4 packets sent, 4 received, 0% packet loss.
+- Router-to-router connectivity: 5 successful ping replies.
+
+## Technologies Used
+- Cisco Packet Tracer
+- Cisco 2911 Routers
+- Cisco 2960 Switches
+- IPv4 Addressing and Subnetting
+- Static Routing
+- ICMP Ping Testing
+
+## Project Structure
+- `TaskFlow-Network.pkt` – Packet Tracer project file
+- `configs/` – Device configuration files
+- `outputs/` – Ping test results
+
+## Future Improvements
+- VLAN Configuration
+- Trunking and Inter-VLAN Routing
+- OSPF Dynamic Routing
+- HSRP Gateway Redundancy
+- Network Failover Testing
+
+## Author
+Muhammad Jamal
+
+## Project Status
+Task 1 – Basic Two-Site Network Connectivity: Completed.
